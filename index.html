@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoCart - Eco-Friendly Products</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f7f4; color: #243024; }
+    header { background: #2e7d32; color: white; padding: 24px; text-align: center; }
+    header h1 { margin: 0; }
+    header p { margin: 6px 0 0; opacity: 0.9; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; padding: 24px; max-width: 1000px; margin: 0 auto; }
+    .card { background: white; border-radius: 10px; padding: 18px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    .card h2 { font-size: 18px; margin: 0 0 8px; }
+    .card .price { color: #2e7d32; font-weight: bold; font-size: 18px; }
+    .card p { font-size: 14px; color: #555; }
+    footer { text-align: center; padding: 20px; font-size: 13px; color: #777; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EcoCart</h1>
+    <p>Everyday eco-friendly products</p>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Bamboo Toothbrush</h2>
+      <p>Biodegradable handle, soft bristles.</p>
+      <span class="price">EUR 3.50</span>
+    </div>
+    <div class="card">
+      <h2>Reusable Water Bottle</h2>
+      <p>Stainless steel, 750 ml, keeps drinks cold.</p>
+      <span class="price">EUR 14.00</span>
+    </div>
+    <div class="card">
+      <h2>Reusable Plate Set</h2>
+      <p>Set of 4 durable plates, dishwasher safe.</p>
+      <span class="price">EUR 12.00</span>
+    </div>
+    <div class="card">
+      <h2>Organic Cotton Tote Bag</h2>
+      <p>Strong, washable, replaces plastic bags.</p>
+      <span class="price">EUR 6.00</span>
+    </div>
+    <div class="card">
+      <h2>Solar Phone Charger</h2>
+      <p>Charge on the go using sunlight.</p>
+      <span class="price">EUR 22.00</span>
+    </div>
+    <div class="card">
+      <h2>Biodegradable Notebook</h2>
+      <p>100 recycled pages with a plantable cover.</p>
+      <span class="price">EUR 5.50</span>
+    </div>
+    <div class="card">
+      <h2>Countertop Bin</h2>
+      <p>Small kitchen bin with a carbon filter.</p>
+      <span class="price">EUR 18.50</span>
+    </div>
+  </div>
+
+  <footer>
+    EcoCart - Proof of Concept hosted on AWS S3
+  </footer>
+</body>
+</html>
